@@ -9,7 +9,7 @@
     </queries>
 
     <application
-        android:label="ORGIN Launcher"
+                android:icon="@drawable/ic_launcher_squircle"
         android:theme="@android:style/Theme.Material.NoActionBar">
 
         <activity
